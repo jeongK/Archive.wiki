@@ -1,1 +1,1 @@
-[UITableView - UIActivityIndicatorView] (UITableView-UIActivityIndicatorView)
+[UITableView - UIActivityIndicatorView] (UITableView-UIActivityIndicatorView) 애니메이션 효과
